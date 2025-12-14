@@ -1,1 +1,1 @@
-© 2025 - [Mairel Solutions](https://mairel.solutions). Alle Rechten voorbehouden.
+© 2025 - [Mairel Solutions](https://mairel.solutions). 
